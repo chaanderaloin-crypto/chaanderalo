@@ -19,9 +19,9 @@ import {
 } from "./firebase.js";
 
 // ─── BUSINESS CONSTANTS (from .env) ──────────────────────────────────────────
-const WA_NUMBER   = import.meta.env.VITE_WHATSAPP_NUMBER   || "919832018896";
+const WA_NUMBER   = import.meta.env.VITE_WHATSAPP_NUMBER   || "917866835940";
 const BIZ_EMAIL   = import.meta.env.VITE_BUSINESS_EMAIL    || "chaanderalo.in@gmail.com";
-const BIZ_PHONE   = import.meta.env.VITE_BUSINESS_PHONE    || "+919832018896";
+const BIZ_PHONE   = import.meta.env.VITE_BUSINESS_PHONE    || "+917866835940";
 const INSTAGRAM   = import.meta.env.VITE_INSTAGRAM_URL     || "https://www.instagram.com/chaanderalo";
 const FACEBOOK    = import.meta.env.VITE_FACEBOOK_URL      || "https://www.facebook.com/profile.php?id=61577682175425";
 const BIZ_ADDRESS = import.meta.env.VITE_BUSINESS_ADDRESS  || "Pandapara checkpost, Jalpaiguri. WB | India. 735132";
