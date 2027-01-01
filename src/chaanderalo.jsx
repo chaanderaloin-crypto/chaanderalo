@@ -1599,7 +1599,7 @@ function Footer() {
         </div>
         <div style={{ display: "flex", alignItems: "center", gap: 10, marginBottom: 12 }}>
           <Icon name="whatsapp" size={14} color={C.brown} style={{ flexShrink: 0 }} />
-          <a href={`https://wa.me/${WA_NUMBER}`} target="_blank" rel="noopener noreferrer" style={{ fontSize: isCompact ? 11 : 13, color: C.darkBrown, textDecoration: "none", fontWeight: 500 }}>+91 98320 18896</a>
+          <a href={`https://wa.me/${WA_NUMBER}`} target="_blank" rel="noopener noreferrer" style={{ fontSize: isCompact ? 11 : 13, color: C.darkBrown, textDecoration: "none", fontWeight: 500 }}>+91 78668 35940</a>
         </div>
         <div style={{ display: "flex", alignItems: "center", gap: 10, marginBottom: 12 }}>
           <Icon name="mail" size={14} color={C.brown} style={{ flexShrink: 0 }} />
